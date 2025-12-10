@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha Naval - Cadastro</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="css/cadastro.css">
+</head>
+<body>
+    <!-- Ondas decorativas -->
+    <div class="ondas-fundo">
+        <div class="onda"></div>
+    </div>
+    
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo">
+            <div class="icone-navio">🚢</div>
+            <h1>Novo Recruta</h1>
+            <p>Junte-se à frota!</p>
+        </div>
+
+        <!-- Formulário de Cadastro -->
+        <form id="formularioCadastro">
+            <div class="grupo-formulario">
+                <label for="nomeUsuario">Nome de Usuário</label>
+                <input type="text" id="nomeUsuario" placeholder="Escolha seu nome de guerra" required minlength="3">
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" placeholder="Crie uma senha forte" required minlength="6">
+                <div class="forca-senha" id="forcaSenha"></div>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="confirmarSenha">Confirmar Senha</label>
+                <input type="password" id="confirmarSenha" placeholder="Digite a senha novamente" required>
+            </div>
+
+            <!-- Requisitos -->
+            <div class="requisitos">
+                <h4>Requisitos:</h4>
+                <ul>
+                    <li>Usuário com no mínimo 3 caracteres</li>
+                    <li>Senha com no mínimo 6 caracteres</li>
+                    <li>As senhas devem ser idênticas</li>
+                </ul>
+            </div>
+
+            <button type="submit" class="botao botao-primario" id="botaoCadastro">Alistar-se</button>
+        </form>
+
+        <!-- Divisor -->
+        <div class="divisor">
+            <span>Já tem uma conta?</span>
+        </div>
+
+        <!-- Link para login -->
+        <div class="link-login">
+            <a href="index.html">Fazer login</a>
+        </div>
+    </div>
+
+    <!-- Biblioteca SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/cadastro.js"></script>
+</body>
+</html>

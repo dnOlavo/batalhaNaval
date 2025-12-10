@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha Naval - Login</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+    <!-- Ondas decorativas -->
+    <div class="ondas-fundo">
+        <div class="onda"></div>
+    </div>
+
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo">
+            <div class="icone-navio">⚓</div>
+            <h1>Batalha Naval</h1>
+            <p>Prepare-se para o combate!</p>
+        </div>
+
+        <!-- Formulário de Login -->
+        <form id="formularioLogin">
+            <div class="grupo-formulario">
+                <label for="nomeUsuario">Usuário</label>
+                <input type="text" id="nomeUsuario" placeholder="Digite seu usuário" required>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" placeholder="Digite sua senha" required>
+            </div>
+
+            <button type="submit" class="botao botao-primario">Entrar no Jogo</button>
+        </form>
+
+        <!-- Divisor -->
+        <div class="divisor">
+            <span>Novo por aqui?</span>
+        </div>
+
+        <!-- Link para cadastro -->
+        <div class="link-cadastro">
+            <a href="cadastro.html">Cadastre-se agora</a>
+        </div>
+    </div>
+
+    <!-- Biblioteca SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>

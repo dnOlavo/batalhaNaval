@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha Naval - Jogo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="css/jogo.css">
+</head>
+
+<body>
+    <div class="cabecalho">
+        <h1>⚓ BATALHA NAVAL ⚓</h1>
+        <div class="info-usuario"><strong>Capitão:</strong> <span id="usuarioAtual"></span></div>
+    </div>
+    <div class="container-jogo">
+        <div class="controles">
+            <div class="linha-controle">
+                <div class="grupo-controle">
+                    <label>Nível de Dificuldade:</label>
+                    <div class="botoes-dificuldade">
+                        <button class="botao botao-dificuldade ativo" onclick="mudarDificuldade('facil')">Fácil (5
+                            navios)</button>
+                        <button class="botao botao-dificuldade" onclick="mudarDificuldade('medio')">Médio (7
+                            navios)</button>
+                        <button class="botao botao-dificuldade" onclick="mudarDificuldade('dificil')">Difícil (10
+                            navios)</button>
+                    </div>
+                </div>
+                <div class="grupo-controle">
+                    <label>Cronômetro:</label>
+                    <div class="exibicao-cronometro" id="cronometro">00:00</div>
+                </div>
+                <div class="grupo-controle">
+                    <label>Controles:</label>
+                    <div class="botoes-jogo">
+                        <button class="botao botao-sucesso" onclick="iniciarJogo()">▶ Iniciar</button>
+                        <button class="botao botao-alerta" id="btnPausar" onclick="pausarJogo()" disabled>⏸
+                            Pausar</button>
+                        <button class="botao botao-perigo" id="btnParar" onclick="pararJogo()" disabled>⏹ Parar</button>
+                        <button class="botao botao-info" onclick="abrirRanking()">🏆 Ranking</button>
+                        <button class="botao botao-secundario" onclick="sairJogo()">🚪 Sair</button>
+                    </div>
+                </div>
+            </div>
+            <div class="linha-controle">
+                <div class="estatisticas">
+                    <div class="item-estatistica">
+                        <div class="rotulo">Tentativas</div>
+                        <div class="valor" id="tentativas">0</div>
+                    </div>
+                    <div class="item-estatistica">
+                        <div class="rotulo">Acertos</div>
+                        <div class="valor" id="acertos">0</div>
+                    </div>
+                    <div class="item-estatistica">
+                        <div class="rotulo">Navios Restantes</div>
+                        <div class="valor" id="naviosRestantes">-</div>
+                    </div>
+                    <div class="item-estatistica">
+                        <div class="rotulo">Precisão</div>
+                        <div class="valor" id="precisao">0%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="wrapper-tabuleiro">
+            <div class="container-tabuleiro">
+                <div class="tabuleiro" id="tabuleiro"></div>
+            </div>
+        </div>
+    </div>
+    <div class="modal-ranking" id="modalRanking">
+        <div class="conteudo-ranking">
+            <h2>🏆 Ranking</h2>
+            <div class="abas-ranking">
+                <button class="ativo" onclick="verRanking('facil')">Fácil</button>
+                <button onclick="verRanking('medio')">Médio</button>
+                <button onclick="verRanking('dificil')">Difícil</button>
+            </div>
+            <ul class="lista-ranking" id="listaRanking"></ul>
+            <button class="fechar-ranking" onclick="fecharRanking()">Fechar</button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/jogo.js"></script>
+</body>
+
+</html>
